@@ -1,509 +1,1310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='scan' x='0' y='0' width='200' height='4' patternUnits='userSpaceOnUse'%3E%3Crect width='200' height='2' fill='%23ffffff' opacity='.07'/%3E%3Crect y='2' width='200' height='2' fill='%23000000' opacity='.4'/%3E%3C/pattern%3E%3Cmask id='dmask'%3E%3Cpath d='M42%2C32 L42%2C168 L102%2C168 C142%2C168 164%2C138 164%2C100 C164%2C62 142%2C32 102%2C32 Z' fill='white'/%3E%3Cpath d='M76%2C62 L76%2C138 L100%2C138 C124%2C138 132%2C120 132%2C100 C132%2C80 124%2C62 100%2C62 Z' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='200' height='200' fill='%230d0d0d'/%3E%3Cpath d='M42%2C32 L42%2C168 L102%2C168 C142%2C168 164%2C138 164%2C100 C164%2C62 142%2C32 102%2C32 Z' fill='%23c8c8b8'/%3E%3Cpath d='M76%2C62 L76%2C138 L100%2C138 C124%2C138 132%2C120 132%2C100 C132%2C80 124%2C62 100%2C62 Z' fill='%230d0d0d'/%3E%3Crect width='200' height='200' fill='url(%23scan)' mask='url(%23dmask)'/%3E%3Crect x='150' y='155' width='18' height='18' rx='2' fill='%2339ff14'/%3E%3C/svg%3E">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="-XTa4EpV2QehMOVgFCHTriwEOL1k_oDqUNUV1US1vcM" />
-  <title>DYNAF.GAMES — Free Browser Games by devdynaf</title>
-  <meta name="description" content="DYNAF.GAMES is a collection of free browser-based games by devdynaf. Play Redstone Lab, Falling Sand, Clay-3D, CYPHER, and more — no account, no download.">
-  <meta name="author" content="devdynaf">
-  <link rel="canonical" href="https://devdynaf.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="DYNAF.GAMES — Free Browser Games">
-  <meta property="og:description" content="Free browser games by devdynaf. Redstone circuits, physics sandboxes, pottery, hacking sims and more. No account, no download.">
-  <meta property="og:url" content="https://devdynaf.github.io/">
-  <meta property="og:site_name" content="DYNAF.GAMES">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="DYNAF.GAMES — Free Browser Games">
-  <meta name="twitter:description" content="Free browser games by devdynaf. No account, no download.">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "DYNAF.GAMES",
-    "url": "https://devdynaf.github.io/",
-    "description": "A collection of free browser-based games by devdynaf. No account or download required.",
-    "author": { "@type": "Person", "name": "devdynaf" },
-    "hasPart": [
-      { "@type": "SoftwareApplication", "name": "Redstone Lab", "url": "https://devdynaf.github.io/redstone-lab/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
-      { "@type": "SoftwareApplication", "name": "Falling Sand", "url": "https://devdynaf.github.io/falling-sand/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
-      { "@type": "SoftwareApplication", "name": "Clay-3D", "url": "https://devdynaf.github.io/clay-3d/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
-      { "@type": "SoftwareApplication", "name": "CYPHER", "url": "https://devdynaf.github.io/CYPHER/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } }
-    ]
+<meta charset="UTF-8" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='scan' x='0' y='0' width='200' height='4' patternUnits='userSpaceOnUse'%3E%3Crect width='200' height='2' fill='%23ffffff' opacity='.07'/%3E%3Crect y='2' width='200' height='2' fill='%23000000' opacity='.4'/%3E%3C/pattern%3E%3Cmask id='dmask'%3E%3Cpath d='M42%2C32 L42%2C168 L102%2C168 C142%2C168 164%2C138 164%2C100 C164%2C62 142%2C32 102%2C32 Z' fill='white'/%3E%3Cpath d='M76%2C62 L76%2C138 L100%2C138 C124%2C138 132%2C120 132%2C100 C132%2C80 124%2C62 100%2C62 Z' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='200' height='200' fill='%230d0d0d'/%3E%3Cpath d='M42%2C32 L42%2C168 L102%2C168 C142%2C168 164%2C138 164%2C100 C164%2C62 142%2C32 102%2C32 Z' fill='%23c8c8b8'/%3E%3Cpath d='M76%2C62 L76%2C138 L100%2C138 C124%2C138 132%2C120 132%2C100 C132%2C80 124%2C62 100%2C62 Z' fill='%230d0d0d'/%3E%3Crect width='200' height='200' fill='url(%23scan)' mask='url(%23dmask)'/%3E%3Crect x='150' y='155' width='18' height='18' rx='2' fill='%2339ff14'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="google-site-verification" content="-XTa4EpV2QehMOVgFCHTriwEOL1k_oDqUNUV1US1vcM" />
+<title>DYNAF.GAMES — Free Browser Games by devdynaf</title>
+<meta name="description" content="DYNAF.GAMES is a collection of free browser-based games by devdynaf. Play Redstone Lab, Falling Sand, Clay-3D, CYPHER, and more — no account, no download.">
+<meta name="author" content="devdynaf">
+<link rel="canonical" href="https://devdynaf.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DYNAF.GAMES — Free Browser Games">
+<meta property="og:description" content="Free browser games by devdynaf. Redstone circuits, physics sandboxes, pottery, hacking sims and more. No account, no download.">
+<meta property="og:url" content="https://devdynaf.github.io/">
+<meta property="og:site_name" content="DYNAF.GAMES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DYNAF.GAMES — Free Browser Games">
+<meta name="twitter:description" content="Free browser games by devdynaf. No account, no download.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "DYNAF.GAMES",
+  "url": "https://devdynaf.github.io/",
+  "description": "A collection of free browser-based games by devdynaf. No account or download required.",
+  "author": { "@type": "Person", "name": "devdynaf" },
+  "hasPart": [
+    { "@type": "SoftwareApplication", "name": "Redstone Lab", "url": "https://devdynaf.github.io/redstone-lab/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
+    { "@type": "SoftwareApplication", "name": "Falling Sand", "url": "https://devdynaf.github.io/falling-sand/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
+    { "@type": "SoftwareApplication", "name": "Clay-3D", "url": "https://devdynaf.github.io/clay-3d/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } },
+    { "@type": "SoftwareApplication", "name": "CYPHER", "url": "https://devdynaf.github.io/CYPHER/", "applicationCategory": "GameApplication", "offers": { "@type": "Offer", "price": "0" } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Bebas+Neue&display=swap" rel="stylesheet" />
+<style>
+  /* ───────────────────────── base ───────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #080808;
+    --surface: #111111;
+    --border: #222222;
+    --text: #e8e8e0;
+    --muted: #555550;
+    --accent: #b8ff57;
+    --accent-dim: rgba(184, 255, 87, 0.08);
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+    --ease: cubic-bezier(.16, 1, .3, 1);
   }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Bebas+Neue&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    :root {
-      --bg: #080808;
-      --surface: #111111;
-      --border: #222222;
-      --text: #e8e8e0;
-      --muted: #555550;
-      --accent: #b8ff57;
-      --accent-dim: rgba(184,255,87,0.08);
-      --font-display: 'Bebas Neue', sans-serif;
-      --font-mono: 'DM Mono', monospace;
-    }
+  html { scroll-behavior: smooth; }
 
-    html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
 
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-mono);
-      font-size: 13px;
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
+  /* scanline overlay */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.18) 2px,
+      rgba(0,0,0,0.18) 4px
+    );
+    pointer-events: none;
+    z-index: 9999;
+  }
 
-    /* Scanline overlay */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background: repeating-linear-gradient(
-        0deg,
-        transparent,
-        transparent 2px,
-        rgba(0,0,0,0.18) 2px,
-        rgba(0,0,0,0.18) 4px
-      );
-      pointer-events: none;
-      z-index: 9999;
-    }
+  /* grain texture */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: -200%;
+    width: 400%;
+    height: 400%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 9998;
+    animation: grain 8s steps(10) infinite;
+  }
 
-    /* Grain texture */
-    body::after {
-      content: '';
-      position: fixed;
-      inset: -200%;
-      width: 400%;
-      height: 400%;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-      opacity: 0.35;
-      pointer-events: none;
-      z-index: 9998;
-      animation: grain 8s steps(10) infinite;
-    }
+  @keyframes grain {
+    0%, 100% { transform: translate(0, 0); }
+    10% { transform: translate(-2%, -3%); }
+    20% { transform: translate(3%, 2%); }
+    30% { transform: translate(-1%, 4%); }
+    40% { transform: translate(4%, -1%); }
+    50% { transform: translate(-3%, 1%); }
+    60% { transform: translate(2%, -4%); }
+    70% { transform: translate(-4%, 3%); }
+    80% { transform: translate(1%, -2%); }
+    90% { transform: translate(3%, 4%); }
+  }
 
-    @keyframes grain {
-      0%, 100% { transform: translate(0, 0); }
-      10% { transform: translate(-2%, -3%); }
-      20% { transform: translate(3%, 2%); }
-      30% { transform: translate(-1%, 4%); }
-      40% { transform: translate(4%, -1%); }
-      50% { transform: translate(-3%, 1%); }
-      60% { transform: translate(2%, -4%); }
-      70% { transform: translate(-4%, 3%); }
-      80% { transform: translate(1%, -2%); }
-      90% { transform: translate(3%, 4%); }
-    }
+  /* ───────────────────── 3D background ───────────────────── */
+  #bg3d {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    pointer-events: none;
+  }
 
-    /* ── Layout ── */
-    .wrapper {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+  .scroll-progress {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    z-index: 100;
+    background: rgba(255,255,255,0.04);
+  }
+  .scroll-progress i {
+    display: block;
+    height: 100%;
+    width: 100%;
+    background: var(--accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    box-shadow: 0 0 12px rgba(184,255,87,.55);
+  }
 
-    /* ── Header ── */
-    header {
-      padding: 52px 0 40px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      opacity: 0;
-      animation: fadeUp 0.6s ease forwards;
-    }
+  .wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
 
-    .logo-block {}
+  /* ───────────────────────── hero ───────────────────────── */
+  .hero {
+    min-height: 40vh;
+    min-height: 40svh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 48px 0 12px;
+    perspective: 1200px;
+    position: relative;
+  }
 
-    .logo {
-      font-family: var(--font-display);
-      font-size: clamp(56px, 10vw, 96px);
-      letter-spacing: 0.02em;
-      line-height: 0.9;
-      color: var(--text);
-    }
+  .hero-stage {
+    transform-style: preserve-3d;
+    will-change: transform, opacity;
+  }
 
-    .logo span {
-      color: var(--accent);
-    }
+  /* extruded 3D logo — 10 stacked layers */
+  .logo3d {
+    display: grid;
+    transform-style: preserve-3d;
+    margin-left: -2px;
+  }
+  .logo-layer {
+    grid-area: 1 / 1;
+    font-family: var(--font-display);
+    font-size: clamp(56px, 10vw, 96px);
+    letter-spacing: 0.02em;
+    line-height: 0.9;
+    color: var(--text);
+    transform: translate3d(0, calc(var(--i) * 0.45px), calc(var(--i) * -3px));
+    white-space: nowrap;
+    user-select: none;
+  }
+  .logo-layer span { color: var(--accent); }
+  .logo-layer:not(:first-child) {
+    color: #17170f;
+    color: color-mix(in srgb, #2c2c20 calc(100% - var(--i) * 9%), #050505);
+  }
+  .logo-layer:not(:first-child) span { color: inherit; }
 
-    .tagline {
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-top: 10px;
-    }
+  .tagline {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 18px;
+  }
 
-    .header-meta {
-      text-align: right;
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      padding-bottom: 4px;
-    }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+  }
+  .btn {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: transparent;
+    display: inline-block;
+    transition: border-color .2s, color .2s, background .2s, transform .2s;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-dim);
+    transform: translateY(-2px);
+  }
+  .btn.primary {
+    background: var(--accent);
+    color: #080808;
+    border-color: var(--accent);
+  }
+  .btn.primary:hover { background: #d6ff95; color: #080808; }
 
-    .header-meta .count {
-      font-size: 28px;
-      font-family: var(--font-display);
-      color: var(--accent);
-      display: block;
-      line-height: 1;
-      margin-bottom: 4px;
-    }
+  .hero-meta {
+    text-align: right;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding-bottom: 6px;
+    flex-shrink: 0;
+    transform-style: preserve-3d;
+    will-change: transform, opacity;
+  }
+  .count {
+    font-size: 44px;
+    font-family: var(--font-display);
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  .count-label { display: block; }
 
-    /* ── Game grid ── */
-    .games-section {
-      padding: 48px 0 80px;
-    }
+  /* ─────────────────── 3D text cylinder ─────────────────── */
+  .ring-wrap {
+    position: relative;
+    z-index: 1;
+    height: 84px;
+    overflow: hidden;
+    perspective: 900px;
+    display: flex;
+    align-items: center;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  }
+  .ring {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .ring span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%) rotateY(var(--a)) translateZ(300px);
+    font-family: var(--font-display);
+    font-size: 30px;
+    letter-spacing: 0.2em;
+    color: rgba(232, 232, 224, 0.16);
+    white-space: nowrap;
+    backface-visibility: hidden;
+  }
 
-    .section-label {
-      font-size: 10px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+  /* ───────────────────── game grid ───────────────────── */
+  .games-section {
+    padding: 0 0 64px;
+    position: relative;
+    z-index: 1;
+  }
 
-    .section-label::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(280px, 1fr));
-      max-width: 900px;
-      gap: 1px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-    }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    max-width: 900px;
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+  }
 
-    /* ── Game card ── */
-    .card {
-      background: var(--bg);
-      padding: 28px;
-      display: flex;
+  .card {
+    display: block;
+    background: var(--bg);
+    position: relative;
+    perspective: 1200px;
+    will-change: opacity;
+  }
+  .js .card { opacity: 0; }
+
+  .card-scene {
+    position: relative;
+    height: 100%;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+
+  .card-face {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .card-front {
+    position: relative;
+    height: 100%;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+  /* invisible full-card link — covers front AND back so a click always plays */
+  .card-cover {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent-dim);
+    opacity: 0;
+    transition: opacity .15s ease;
+    pointer-events: none;
+  }
+  .card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(184,255,87,0.14), transparent 62%);
+    opacity: var(--glow, 0);
+    transition: opacity .3s ease;
+    pointer-events: none;
+  }
+  .card:hover { --glow: 1; background: var(--surface); }
+  .card:hover::before { opacity: 1; }
+
+  .card-img {
+    width: calc(100% + 56px);
+    margin: -28px -28px 0 -28px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid var(--border);
+    filter: grayscale(0.25) brightness(0.9);
+    transition: filter .2s ease;
+  }
+  .card:hover .card-img { filter: grayscale(0) brightness(1); }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+  .card-icon {
+    font-size: 28px;
+    line-height: 1;
+    filter: grayscale(0.3);
+    transition: filter .15s ease;
+  }
+  .card:hover .card-icon { filter: grayscale(0); }
+
+  .card-arrow {
+    font-size: 18px;
+    color: var(--muted);
+    transition: transform .2s ease, color .15s ease;
+    font-style: normal;
+  }
+  .card:hover .card-arrow {
+    transform: translate(3px, -3px);
+    color: var(--accent);
+  }
+
+  .card-num {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    transition: color .15s ease;
+  }
+  .card:hover .card-num { color: var(--accent); }
+
+  .card-title {
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: var(--text);
+  }
+
+  .card-desc {
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.55;
+    flex: 1;
+  }
+
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+  }
+  .tag {
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 2px 7px;
+    transition: border-color .15s, color .15s;
+  }
+  .card:hover .tag {
+    border-color: rgba(184,255,87,0.25);
+    color: var(--accent);
+  }
+
+  .card-foot {
+    font-size: 9.5px;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    transition: color .15s;
+    margin-top: 2px;
+  }
+  .card:hover .card-foot { color: var(--accent); }
+
+  .card:focus-within { outline: 1px solid var(--accent); outline-offset: 2px; }
+
+  /* ── card back ── */
+  .card-back {
+    position: absolute;
+    inset: 0;
+    padding: 24px;
+    background: var(--surface);
+    background-image: repeating-linear-gradient(
+      0deg,
+      rgba(184,255,87,0.035) 0 1px,
+      transparent 1px 20px
+    );
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .back-num {
+    font-size: 9.5px;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+  }
+  .back-title {
+    font-family: var(--font-display);
+    font-size: 30px;
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+  .back-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 4px 0;
+  }
+  .back-specs > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 5px;
+  }
+  .back-specs dt {
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+  }
+  .back-specs dd {
+    font-size: 10.5px;
+    color: var(--text);
+    text-align: right;
+  }
+  .back-desc {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.55;
+    flex: 1;
+  }
+  .card-play {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(184,255,87,.4);
+    padding-bottom: 3px;
+    align-self: flex-start;
+    position: relative;
+    z-index: 3;
+    transition: color .15s, border-color .15s;
+  }
+  .card-play:hover { color: #d6ff95; border-color: #d6ff95; }
+
+  /* ───────────────────────── footer ───────────────────────── */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+  }
+  footer a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color .15s;
+  }
+  footer a:hover { color: var(--accent); }
+
+  .noscript-note {
+    border: 1px solid var(--border);
+    padding: 16px;
+    margin: 0 0 64px;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+  .noscript-note a { color: var(--accent); }
+
+  /* ───────────────────── reduced motion ───────────────────── */
+  .reduced #bg3d,
+  .reduced .ring-wrap { display: none; }
+  .reduced .card { opacity: 1 !important; }
+  .reduced .hero-stage,
+  .reduced .hero-meta { transform: none !important; opacity: 1 !important; }
+
+  /* ───────────────────── responsive ───────────────────── */
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, minmax(240px, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .hero {
       flex-direction: column;
-      gap: 12px;
-      cursor: pointer;
-      text-decoration: none;
-      color: inherit;
-      position: relative;
-      overflow: hidden;
-      transition: background 0.15s ease;
-      opacity: 0;
-      animation: fadeUp 0.5s ease forwards;
-    }
-
-    .card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: var(--accent-dim);
-      opacity: 0;
-      transition: opacity 0.15s ease;
-    }
-
-    .card:hover {
-      background: var(--surface);
-    }
-
-    .card:hover::before {
-      opacity: 1;
-    }
-
-    .card:hover .card-arrow {
-      transform: translate(3px, -3px);
-      color: var(--accent);
-    }
-
-    .card:hover .card-num {
-      color: var(--accent);
-    }
-
-    .card-top {
-      display: flex;
       align-items: flex-start;
-      justify-content: space-between;
+      justify-content: center;
+      gap: 14px;
+      min-height: 70svh;
     }
-
-    .card-icon {
-      font-size: 28px;
-      line-height: 1;
-      filter: grayscale(0.3);
-      transition: filter 0.15s ease;
-    }
-
-    .card:hover .card-icon {
-      filter: grayscale(0);
-    }
-
-    .card-arrow {
-      font-size: 18px;
-      color: var(--muted);
-      transition: transform 0.2s ease, color 0.15s ease;
-      font-style: normal;
-    }
-
-    .card-num {
-      font-size: 10px;
-      letter-spacing: 0.15em;
-      color: var(--muted);
-      transition: color 0.15s ease;
-    }
-
-    .card-title {
-      font-family: var(--font-display);
-      font-size: 26px;
-      letter-spacing: 0.04em;
-      line-height: 1;
-      color: var(--text);
-    }
-
-    .card-desc {
-      font-size: 11.5px;
-      color: var(--muted);
-      line-height: 1.55;
-      flex: 1;
-    }
-
-    .card-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 4px;
-    }
-
-    .tag {
-      font-size: 9.5px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 2px 7px;
-      transition: border-color 0.15s, color 0.15s;
-    }
-
-    .card:hover .tag {
-      border-color: rgba(184,255,87,0.25);
-      color: var(--accent);
-    }
-
-    /* ── Card image ── */
-    .card-img {
-      width: calc(100% + 56px);
-      margin: -28px -28px 0 -28px;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      display: block;
-      border-bottom: 1px solid var(--border);
-      filter: grayscale(0.25) brightness(0.9);
-      transition: filter 0.2s ease;
-    }
-
-    .card:hover .card-img {
-      filter: grayscale(0) brightness(1);
-    }
-
-    /* Stagger card animations */
-    .card:nth-child(1) { animation-delay: 0.15s; }
-    .card:nth-child(2) { animation-delay: 0.22s; }
-    .card:nth-child(3) { animation-delay: 0.29s; }
-    .card:nth-child(4) { animation-delay: 0.36s; }
-    .card:nth-child(5) { animation-delay: 0.43s; }
-    .card:nth-child(6) { animation-delay: 0.50s; }
-
-    /* ── Footer ── */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: var(--muted);
-      font-size: 10.5px;
-      letter-spacing: 0.1em;
-      opacity: 0;
-      animation: fadeUp 0.5s ease 0.6s forwards;
-    }
-
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.15s;
-    }
-
-    footer a:hover { color: var(--accent); }
-
-    /* ── Animations ── */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(12px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ── Mobile ── */
-    @media (max-width: 600px) {
-      header { flex-direction: column; align-items: flex-start; gap: 8px; }
-      .header-meta { text-align: left; }
-      .grid { grid-template-columns: 1fr; }
-      footer { flex-direction: column; gap: 8px; text-align: center; }
-    }
-  </style>
+    .hero-meta { text-align: left; }
+    .grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; gap: 8px; text-align: center; }
+  }
+</style>
 </head>
 <body>
-<div class="wrapper">
 
-  <header>
-    <div class="logo-block">
-      <div class="logo">DYNAF<span>.</span>GAMES</div>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="scroll-progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<div class="wrapper">
+  <header class="hero" id="hero">
+    <div class="hero-stage" id="heroStage">
+      <div class="logo3d" role="img" aria-label="DYNAF.GAMES">
+        <span class="logo-layer" style="--i:0" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:1" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:2" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:3" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:4" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:5" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:6" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:7" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:8" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+        <span class="logo-layer" style="--i:9" aria-hidden="true">DYNAF<span>.</span>GAMES</span>
+      </div>
       <div class="tagline">Browser minigames — no account, no download</div>
     </div>
-    <div class="header-meta">
-      <span class="count" id="game-count">05</span>
-      games available
+
+    <div class="hero-meta" id="heroMeta">
+      <span class="count" id="game-count">00</span>
+      <span class="count-label">games available</span>
     </div>
   </header>
+</div>
 
-  <main class="games-section">
+<div class="ring-wrap" aria-hidden="true">
+  <div class="ring" id="ring"></div>
+</div>
+
+<div class="wrapper">
+  <main class="games-section" id="games">
     <div class="section-label">All games</div>
-
-    <div class="grid" id="game-grid">
-
-      <!-- GAME 1 -->
-      <a class="card" href="https://devdynaf.github.io/redstone-lab/">
-        <img class="card-img" src="img/redstone-lab.png" alt="Redstone Lab preview" />
-        <div class="card-top">
-          <span class="card-icon">⚡</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">01</div>
-        <div class="card-title">REDSTONE LAB</div>
-        <div class="card-desc">Build and simulate Minecraft-style redstone circuits. Wire up logic gates, pistons, and repeaters in real time.</div>
-        <div class="card-tags">
-          <span class="tag">Sandbox</span>
-          <span class="tag">Logic</span>
-          <span class="tag">Builder</span>
-        </div>
-      </a>
-
-      <!-- GAME 2 -->
-      <a class="card" href="https://devdynaf.github.io/falling-sand/">
-        <img class="card-img" src="img/falling-sand.png" alt="Falling Sand preview" />
-        <div class="card-top">
-          <span class="card-icon">🔥</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">02</div>
-        <div class="card-title">FALLING SAND</div>
-        <div class="card-desc">Simulate fire, water, oil, lava, acid, and more. Watch elements interact and burn in a persistent sandbox.</div>
-        <div class="card-tags">
-          <span class="tag">Simulation</span>
-          <span class="tag">Sandbox</span>
-          <span class="tag">Physics</span>
-        </div>
-      </a>
-
-            <!-- GAME 3 -->
-      <a class="card" href="https://devdynaf.github.io/clay-3d/">
-        <img class="card-img" src="img/Screenshot 2026-08-04 215411.png" alt="Clay 3D preview" />
-        <div class="card-top">
-          <span class="card-icon">🏺</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">03</div>
-        <div class="card-title">CLAY-3D</div>
-        <div class="card-desc">Simulate realistic clay spinning and moulding on a potter's wheel. Paint your pot the way you like it.</div>
-        <div class="card-tags">
-          <span class="tag">Simulation</span>
-          <span class="tag">Pottery</span>
-          <span class="tag">Art</span>
-        </div>
-      </a>
-     
-      <!-- GAME 4 -->
-      <a class="card" href="https://devdynaf.github.io/CYPHER/">
-        <img class="card-img" src="img/CYPHER.png" alt="Cypher preview" />
-        <div class="card-top">
-          <span class="card-icon">🖥️</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">04</div>
-        <div class="card-title">CYPHER</div>
-        <div class="card-desc">Infiltrate high-security networks using real terminal commands and tactical exploits. One wrong keypress triggers the system trace.</div>
-        <div class="card-tags">
-          <span class="tag">Simulation</span>
-          <span class="tag">Hacking</span>
-          <span class="tag">Computer</span>
-        </div>
-      </a>
-
-      <!-- GAME 5 -->
-      <a class="card" href="https://devdynaf.github.io/rocketry/">
-        <img class="card-img" src="img/rocketry.png" alt="Rocketry preview" />
-        <div class="card-top">
-          <span class="card-icon">🛰️</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">05</div>
-        <div class="card-title">Rocketry</div>
-        <div class="card-desc">Build custom rockets component by component, manage thrust-to-weight ratios, and conquer the physics of spaceflight.</div>
-        <div class="card-tags">
-          <span class="tag">Simulation</span>
-          <span class="tag">Launching</span>
-          <span class="tag">Building</span>
-        </div>
-      </a>
-
-       <!-- GAME 6 -->
-      <a class="card" href="https://devdynaf.github.io/cursorastheterrain/">
-        <img class="card-img" src="img/Screenshot 2026-11-10 194909.png" alt="CATT preview" />
-        <div class="card-top">
-          <span class="card-icon">🖱️</span>
-          <i class="card-arrow">↗</i>
-        </div>
-        <div class="card-num">06</div>
-        <div class="card-title">Cursor As The Terrain</div>
-        <div class="card-desc">A physics-driven platformer where your mouse cursor is a solid object.</div>
-        <div class="card-tags">
-          <span class="tag">Physics</span>
-          <span class="tag">Platformer</span>
-          <span class="tag">Leveling</span>
-        </div>
-      </a>
-
-    </div>
+    <div class="grid" id="game-grid"></div>
+    <noscript>
+      <p class="noscript-note">
+        JavaScript is required to browse the library here. You can still play every game directly at
+        <a href="https://devdynaf.github.io/">devdynaf.github.io</a>.
+      </p>
+    </noscript>
   </main>
+</div>
 
+<div class="wrapper">
   <footer>
     <span>DYNAF.GAMES</span>
     <span>All games run in your browser — no account needed</span>
   </footer>
-
 </div>
 
 <script>
-  // Auto-update game count from grid
-  const cards = document.querySelectorAll('.card');
-  document.getElementById('game-count').textContent =
-    String(cards.length).padStart(2, '0');
+(function () {
+  'use strict';
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+  var lerp = function (a, b, t) { return a + (b - a) * t; };
+  var pad2 = function (n) { return String(n).padStart(2, '0'); };
+  var getScroll = function () { return window.scrollY || window.pageYOffset || 0; };
+
+  var IMG_BASE = 'https://devdynaf.github.io/img/';
+
+  var GAMES = [
+    {
+      title: "REDSTONE LAB",
+      icon: "⚡",
+      img: "redstone-lab.png",
+      url: "https://devdynaf.github.io/redstone-lab/",
+      desc: "Build and simulate Minecraft-style redstone circuits. Wire up logic gates, pistons, and repeaters in real time.",
+      tags: ["Sandbox", "Logic", "Builder"],
+      specs: { type: "Sandbox · Logic", controls: "Mouse + keyboard", stack: "Canvas 2D" },
+      blurb: "Wire up logic gates, pistons and repeaters, then power the circuit and watch it run in real time."
+    },
+    {
+      title: "FALLING SAND",
+      icon: "🔥",
+      img: "falling-sand.png",
+      url: "https://devdynaf.github.io/falling-sand/",
+      desc: "Simulate fire, water, oil, lava, acid, and more. Watch elements interact and burn in a persistent sandbox.",
+      tags: ["Simulation", "Sandbox", "Physics"],
+      specs: { type: "Particle · Physics", controls: "Mouse", stack: "Canvas 2D" },
+      blurb: "Drop elements into the sandbox and watch fire, water, oil, lava and acid react with each other."
+    },
+    {
+      title: "CLAY-3D",
+      icon: "🏺",
+      img: "Screenshot%202026-08-04%20215411.png",
+      url: "https://devdynaf.github.io/clay-3d/",
+      desc: "Simulate realistic clay spinning and moulding on a potter's wheel. Paint your pot the way you like it.",
+      tags: ["Simulation", "Pottery", "Art"],
+      specs: { type: "Simulation · Art", controls: "Mouse + drag", stack: "WebGL" },
+      blurb: "Shape a spinning pot with your cursor, then paint it with your own colour palette."
+    },
+    {
+      title: "CYPHER",
+      icon: "🖥️",
+      img: "CYPHER.png",
+      url: "https://devdynaf.github.io/CYPHER/",
+      desc: "Infiltrate high-security networks using real terminal commands and tactical exploits. One wrong keypress triggers the system trace.",
+      tags: ["Simulation", "Hacking", "Computer"],
+      specs: { type: "Hacking · Terminal", controls: "Keyboard", stack: "Canvas 2D" },
+      blurb: "Type real commands, chain exploits and stay ahead of the trace while you break into the network."
+    },
+    {
+      title: "Rocketry",
+      icon: "🛰️",
+      img: "rocketry.png",
+      url: "https://devdynaf.github.io/rocketry/",
+      desc: "Build custom rockets component by component, manage thrust-to-weight ratios, and conquer the physics of spaceflight.",
+      tags: ["Simulation", "Launching", "Building"],
+      specs: { type: "Builder · Physics", controls: "Mouse + keyboard", stack: "Canvas 2D" },
+      blurb: "Stack stages, balance thrust-to-weight, then light the engines and see how far your rocket can go."
+    },
+    {
+      title: "Cursor As The Terrain",
+      icon: "🖱️",
+      img: "Screenshot%202026-11-10%20194909.png",
+      url: "https://devdynaf.github.io/cursorastheterrain/",
+      desc: "A physics-driven platformer where your mouse cursor is a solid object.",
+      tags: ["Physics", "Platformer", "Leveling"],
+      specs: { type: "Platformer · Physics", controls: "Mouse", stack: "Canvas 2D" },
+      blurb: "Your cursor is solid ground. Move it to build bridges and carry the player through each level."
+    }
+  ];
+
+  function buildCards() {
+    var grid = document.getElementById('game-grid');
+    if (!grid) return;
+    var total = pad2(GAMES.length);
+    var html = '';
+
+    GAMES.forEach(function (g, i) {
+      var num = pad2(i + 1);
+      var tags = g.tags.map(function (t) {
+        return '<span class="tag">' + t + '</span>';
+      }).join('');
+
+      html +=
+        '<article class="card">' +
+          '<div class="card-scene">' +
+
+            '<div class="card-face card-front">' +
+              '<a class="card-cover" href="' + g.url + '" aria-label="Play ' + g.title + '"></a>' +
+              '<img class="card-img" src="' + IMG_BASE + g.img + '" alt="' + g.title + ' preview" loading="lazy" />' +
+              '<div class="card-top">' +
+                '<span class="card-icon">' + g.icon + '</span>' +
+                '<i class="card-arrow">↗</i>' +
+              '</div>' +
+              '<div class="card-num">' + num + '</div>' +
+              '<div class="card-title">' + g.title + '</div>' +
+              '<div class="card-desc">' + g.desc + '</div>' +
+              '<div class="card-tags">' + tags + '</div>' +
+              '<div class="card-foot">HOVER FOR DETAILS</div>' +
+            '</div>' +
+
+            '<div class="card-face card-back">' +
+              '<a class="card-cover" href="' + g.url + '" tabindex="-1" aria-hidden="true"></a>' +
+              '<span class="back-num">' + num + ' / ' + total + '</span>' +
+              '<div class="back-title">' + g.title + '</div>' +
+              '<dl class="back-specs">' +
+                '<div><dt>TYPE</dt><dd>' + g.specs.type + '</dd></div>' +
+                '<div><dt>CONTROLS</dt><dd>' + g.specs.controls + '</dd></div>' +
+                '<div><dt>BUILT WITH</dt><dd>' + g.specs.stack + '</dd></div>' +
+              '</dl>' +
+              '<p class="back-desc">' + g.blurb + '</p>' +
+              '<a class="card-play" href="' + g.url + '" tabindex="-1">PLAY NOW ↗</a>' +
+            '</div>' +
+
+          '</div>' +
+        '</article>';
+    });
+
+    grid.innerHTML = html;
+  }
+
+  buildCards();
+
+  var countEl = document.getElementById('game-count');
+  if (countEl) countEl.textContent = pad2(GAMES.length);
+
+  /* ════════════════ background canvas ════════════════ */
+  var canvas = document.getElementById('bg3d');
+  var ctx = canvas ? canvas.getContext('2d') : null;
+  var W = 0, H = 0, DPR = 1;
+
+  function resize() {
+    if (!canvas) return;
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.floor(W * DPR);
+    canvas.height = Math.floor(H * DPR);
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  if (canvas) {
+    resize();
+    window.addEventListener('resize', resize);
+  }
+
+  /* ── 3D helpers ── */
+  function rotPoint(p, rx, ry, rz) {
+    var x = p[0], y = p[1], z = p[2];
+    var c = Math.cos(rx), s = Math.sin(rx);
+    var y1 = y * c - z * s, z1 = y * s + z * c;
+    c = Math.cos(ry); s = Math.sin(ry);
+    var x1 = x * c + z1 * s, z2 = -x * s + z1 * c;
+    c = Math.cos(rz); s = Math.sin(rz);
+    return [x1 * c - y1 * s, x1 * s + y1 * c, z2];
+  }
+
+  function circle3(R, steps, rx, ry, rz) {
+    var pts = [];
+    for (var i = 0; i <= steps; i++) {
+      var a = i / steps * Math.PI * 2;
+      pts.push(rotPoint([Math.cos(a) * R, Math.sin(a) * R, 0], rx, ry, rz));
+    }
+    return pts;
+  }
+
+  function sphereLines(R, lat, lon) {
+    var lines = [], i, j;
+    for (i = 1; i < lat; i++) {
+      var phi = i / lat * Math.PI;
+      var y = R * Math.cos(phi), rr = R * Math.sin(phi);
+      var ring = [];
+      for (j = 0; j <= 40; j++) {
+        var th = j / 40 * Math.PI * 2;
+        ring.push([rr * Math.cos(th), y, rr * Math.sin(th)]);
+      }
+      lines.push(ring);
+    }
+    for (i = 0; i < lon; i++) {
+      var th2 = i / lon * Math.PI * 2;
+      var ring2 = [];
+      for (j = 0; j <= 40; j++) {
+        var phi2 = j / 40 * Math.PI;
+        ring2.push([R * Math.sin(phi2) * Math.cos(th2), R * Math.cos(phi2), R * Math.sin(phi2) * Math.sin(th2)]);
+      }
+      lines.push(ring2);
+    }
+    return lines;
+  }
+
+  function torusLines(R, r, major, minor) {
+    var lines = [];
+    for (var i = 0; i < major; i++) {
+      var u = i / major * Math.PI * 2;
+      var ring = [];
+      for (var j = 0; j <= minor; j++) {
+        var v = j / minor * Math.PI * 2;
+        ring.push([
+          (R + r * Math.cos(v)) * Math.cos(u),
+          (R + r * Math.cos(v)) * Math.sin(u),
+          r * Math.sin(v)
+        ]);
+      }
+      lines.push(ring);
+    }
+    return lines;
+  }
+
+  function gyroLines(R) {
+    return [
+      circle3(R, 48, 0, 0, 0),
+      circle3(R, 48, Math.PI / 2, 0, 0),
+      circle3(R, 48, 0, Math.PI / 2, 0)
+    ];
+  }
+
+  var PHI = (1 + Math.sqrt(5)) / 2;
+  var icoV = [
+    [-1, PHI, 0], [1, PHI, 0], [-1, -PHI, 0], [1, -PHI, 0],
+    [0, -1, PHI], [0, 1, PHI], [0, -1, -PHI], [0, 1, -PHI],
+    [PHI, 0, -1], [PHI, 0, 1], [-PHI, 0, -1], [-PHI, 0, 1]
+  ].map(function (v) {
+    var l = Math.hypot(v[0], v[1], v[2]);
+    return [v[0] / l, v[1] / l, v[2] / l];
+  });
+
+  var octV = [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];
+  var cubeV = [];
+  [-1, 1].forEach(function (x) {
+    [-1, 1].forEach(function (y) {
+      [-1, 1].forEach(function (z) { cubeV.push([x, y, z]); });
+    });
+  });
+
+  function buildEdges(verts, maxDist) {
+    var edges = [];
+    for (var i = 0; i < verts.length; i++) {
+      for (var j = i + 1; j < verts.length; j++) {
+        var d = Math.hypot(
+          verts[i][0] - verts[j][0],
+          verts[i][1] - verts[j][1],
+          verts[i][2] - verts[j][2]
+        );
+        if (d < maxDist) edges.push([i, j]);
+      }
+    }
+    return edges;
+  }
+
+  var icoE = buildEdges(icoV, 1.2);
+  var octE = buildEdges(octV, 1.5);
+  var cubeE = buildEdges(cubeV, 2.1);
+
+  var SOLIDS = {
+    ico:  { v: icoV,  e: icoE },
+    oct:  { v: octV,  e: octE },
+    cube: { v: cubeV, e: cubeE }
+  };
+
+  var N = 240;
+  var spherePts = [];
+  var knotPts = [];
+  var golden = Math.PI * (3 - Math.sqrt(5));
+  for (var s = 0; s < N; s++) {
+    var y = 1 - (s / (N - 1)) * 2;
+    var r = Math.sqrt(Math.max(0, 1 - y * y));
+    var th = golden * s;
+    spherePts.push([Math.cos(th) * r * 2.2, y * 2.2, Math.sin(th) * r * 2.2]);
+
+    var t = (s / (N - 1)) * Math.PI * 2;
+    var kr = 2 + Math.cos(3 * t) * 0.9;
+    knotPts.push([kr * Math.cos(2 * t), kr * Math.sin(2 * t), Math.sin(3 * t) * 1.2]);
+  }
+
+  var shapes = [
+    { kind: 'morph',  ax: 0.72, ay: 0.36, s: 58,  rx: 0.30, ry: 0.55, spin:  0.00016, depth: 0.55, alpha: 0.30, rgb: '184,255,87' },
+    { kind: 'sphere', ax: 0.16, ay: 0.24, s: 150, rx: 0.15, ry: 0.30, spin:  0.00010, depth: 0.28, alpha: 0.075, rgb: '232,232,224' },
+    { kind: 'torus',  ax: 0.88, ay: 0.66, s: 120, rx: 0.60, ry: 0.20, spin:  0.00020, depth: 0.40, alpha: 0.16,  rgb: '184,255,87' },
+    { kind: 'gyro',   ax: 0.09, ay: 0.74, s: 62,  rx: 0.20, ry: 0.50, spin:  0.00024, depth: 0.32, alpha: 0.20,  rgb: '184,255,87' },
+    { kind: 'cube',   ax: 0.93, ay: 0.14, s: 34,  rx: 0.50, ry: 0.90, spin: -0.00022, depth: 0.24, alpha: 0.16,  rgb: '232,232,224' },
+    { kind: 'ico',    ax: 0.30, ay: 0.90, s: 50,  rx: 0.90, ry: 0.40, spin:  0.00030, depth: 0.26, alpha: 0.17,  rgb: '184,255,87' },
+    { kind: 'oct',    ax: 0.62, ay: 0.08, s: 34,  rx: 0.30, ry: 0.70, spin:  0.00034, depth: 0.20, alpha: 0.15,  rgb: '232,232,224' },
+    { kind: 'knot',   ax: 0.44, ay: 1.04, s: 62,  rx: 0.20, ry: 0.80, spin: -0.00012, depth: 0.42, alpha: 0.14,  rgb: '184,255,87' },
+    { kind: 'morph',  ax: 0.82, ay: 1.22, s: 34,  rx: 0.50, ry: 0.90, spin:  0.00014, depth: 0.44, alpha: 0.20,  rgb: '184,255,87' },
+    { kind: 'sphere', ax: 0.52, ay: 0.56, s: 78,  rx: 0.80, ry: 0.20, spin: -0.00018, depth: 0.34, alpha: 0.065, rgb: '232,232,224' },
+    { kind: 'cube',   ax: 0.04, ay: 0.46, s: 24,  rx: 0.20, ry: 0.60, spin:  0.00026, depth: 0.18, alpha: 0.13,  rgb: '184,255,87' },
+    { kind: 'torus',  ax: 0.34, ay: 0.62, s: 62,  rx: 0.90, ry: 0.30, spin:  0.00016, depth: 0.30, alpha: 0.13,  rgb: '232,232,224' },
+    { kind: 'oct',    ax: 0.74, ay: 0.86, s: 38,  rx: 0.60, ry: 0.20, spin: -0.00028, depth: 0.24, alpha: 0.15,  rgb: '184,255,87' },
+    { kind: 'gyro',   ax: 0.20, ay: 1.14, s: 44,  rx: 0.30, ry: 0.80, spin:  0.00020, depth: 0.32, alpha: 0.13,  rgb: '232,232,224' }
+  ];
+
+  var stars = [];
+  for (var st = 0; st < 150; st++) {
+    stars.push({
+      x: Math.random(),
+      y: Math.random(),
+      z: 0.15 + Math.random() * 0.85,
+      r: Math.random() < 0.85 ? 1 : 1.8,
+      ph: Math.random() * Math.PI * 2,
+      sp: 0.0008 + Math.random() * 0.0018
+    });
+  }
+
+  var marks = [];
+  for (var mk = 0; mk < 12; mk++) {
+    marks.push({
+      x: Math.random(),
+      y: Math.random(),
+      z: 0.2 + Math.random() * 0.6,
+      s: 4 + Math.random() * 4
+    });
+  }
+
+  function project(p, rotX, rotY, camZ, fov) {
+    var x = p[0], yy = p[1], z = p[2];
+    var cy = Math.cos(rotY), sy = Math.sin(rotY);
+    var x1 = x * cy + z * sy;
+    var z1 = -x * sy + z * cy;
+    var cx = Math.cos(rotX), sx = Math.sin(rotX);
+    var y1 = yy * cx - z1 * sx;
+    var z2 = yy * sx + z1 * cx + camZ;
+    var sc = fov / Math.max(40, z2);
+    return [x1 * sc, y1 * sc];
+  }
+
+  var mouseX = 0, mouseY = 0;
+  window.addEventListener('pointermove', function (e) {
+    if (!W || !H) return;
+    mouseX = e.clientX / W - 0.5;
+    mouseY = e.clientY / H - 0.5;
+  }, { passive: true });
+
+  function strokeLines(lines, px, py, rotX, rotY, scale, rgb, alpha, width) {
+    ctx.beginPath();
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i];
+      for (var j = 0; j < line.length; j++) {
+        var q = project([line[j][0] * scale, line[j][1] * scale, line[j][2] * scale], rotX, rotY, 900, 620);
+        var x = px + q[0], y = py + q[1];
+        if (j === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+    }
+    ctx.strokeStyle = 'rgba(' + rgb + ',' + (alpha * 0.22).toFixed(3) + ')';
+    ctx.lineWidth = width * 5;
+    ctx.stroke();
+    ctx.strokeStyle = 'rgba(' + rgb + ',' + alpha.toFixed(3) + ')';
+    ctx.lineWidth = width;
+    ctx.stroke();
+  }
+
+  function strokeSolid(verts, edges, px, py, rotX, rotY, scale, rgb, alpha, width) {
+    var pts = [];
+    for (var i = 0; i < verts.length; i++) {
+      var v = verts[i];
+      pts.push(project([v[0] * scale, v[1] * scale, v[2] * scale], rotX, rotY, 900, 620));
+    }
+    ctx.beginPath();
+    for (var e = 0; e < edges.length; e++) {
+      ctx.moveTo(px + pts[edges[e][0]][0], py + pts[edges[e][0]][1]);
+      ctx.lineTo(px + pts[edges[e][1]][0], py + pts[edges[e][1]][1]);
+    }
+    ctx.strokeStyle = 'rgba(' + rgb + ',' + (alpha * 0.35).toFixed(3) + ')';
+    ctx.lineWidth = width * 3;
+    ctx.stroke();
+    ctx.strokeStyle = 'rgba(' + rgb + ',' + alpha.toFixed(3) + ')';
+    ctx.lineWidth = width;
+    ctx.stroke();
+
+    ctx.fillStyle = 'rgba(' + rgb + ',' + alpha.toFixed(3) + ')';
+    for (var pv = 0; pv < pts.length; pv++) {
+      ctx.fillRect(px + pts[pv][0] - 1, py + pts[pv][1] - 1, 2, 2);
+    }
+  }
+
+  function drawBackground(time) {
+    if (!ctx) return;
+    ctx.clearRect(0, 0, W, H);
+    var scroll = getScroll();
+    var mobile = W < 720;
+    var scaleMul = mobile ? 0.62 : 1;
+
+    var gx = W * 0.70 + mouseX * 30;
+    var gy = H * 0.38 - scroll * 0.04;
+    var glow = ctx.createRadialGradient(gx, gy, 0, gx, gy, Math.max(W, H) * 0.42);
+    glow.addColorStop(0, 'rgba(184,255,87,0.055)');
+    glow.addColorStop(1, 'rgba(184,255,87,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, W, H);
+
+    var horizon = H * 0.56;
+    var vpX = W * 0.5 + mouseX * 40;
+    var phase = ((scroll * 0.0016) % 1 + 1) % 1;
+
+    ctx.lineWidth = 1;
+    for (var i = 0; i < 26; i++) {
+      var k = i + phase;
+      var gy2 = horizon + (H - horizon) / (1 + k * 0.42);
+      var ga = 0.055 * (1 - Math.min(1, k / 26)) + 0.008;
+      ctx.strokeStyle = 'rgba(184,255,87,' + ga.toFixed(3) + ')';
+      ctx.beginPath();
+      ctx.moveTo(0, gy2);
+      ctx.lineTo(W, gy2);
+      ctx.stroke();
+    }
+    for (var v = -14; v <= 14; v++) {
+      var xb = vpX + (v / 14) * W * 1.5;
+      var va = 0.035 * (1 - Math.abs(v) / 16);
+      ctx.strokeStyle = 'rgba(184,255,87,' + va.toFixed(3) + ')';
+      ctx.beginPath();
+      ctx.moveTo(vpX, horizon);
+      ctx.lineTo(xb, H + 2);
+      ctx.stroke();
+    }
+
+    var fade = ctx.createLinearGradient(0, horizon - 40, 0, horizon + 200);
+    fade.addColorStop(0, 'rgba(8,8,8,1)');
+    fade.addColorStop(1, 'rgba(8,8,8,0)');
+    ctx.fillStyle = fade;
+    ctx.fillRect(0, horizon - 40, W, 240);
+
+    for (var s2 = 0; s2 < stars.length; s2++) {
+      var star = stars[s2];
+      var sx = star.x * W + mouseX * 30 * star.z;
+      var sy = ((star.y * H - scroll * 0.06 * star.z) % H + H) % H;
+      var tw = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(time * star.sp + star.ph));
+      var sa = (0.05 + 0.16 * star.z) * tw;
+      ctx.fillStyle = 'rgba(232,232,224,' + sa.toFixed(3) + ')';
+      ctx.fillRect(sx, sy, star.r, star.r);
+    }
+
+    var wrapH = H + 500;
+    var morph = 0.5 - 0.5 * Math.cos(time * 0.00018 + scroll * 0.0006);
+
+    for (var si = 0; si < shapes.length; si++) {
+      var sh = shapes[si];
+      var rotX = sh.rx + time * sh.spin * 0.6;
+      var rotY = sh.ry + time * sh.spin;
+      var px = sh.ax * W + mouseX * 60 * sh.depth;
+      var py = sh.ay * H - scroll * 0.10 * sh.depth;
+      py = ((py % wrapH) + wrapH) % wrapH - 250;
+      var sc = sh.s * scaleMul;
+
+      if (sh.kind === 'morph') {
+        var morphLine = [];
+        for (var m = 0; m < N; m++) {
+          var a = spherePts[m], b = knotPts[m];
+          morphLine.push([
+            lerp(a[0], b[0], morph),
+            lerp(a[1], b[1], morph),
+            lerp(a[2], b[2], morph)
+          ]);
+        }
+        strokeLines([morphLine], px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1.3);
+      } else if (sh.kind === 'knot') {
+        strokeLines([knotPts], px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1.1);
+      } else if (sh.kind === 'sphere') {
+        strokeLines(sphereLines(1, 5, 8), px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1);
+      } else if (sh.kind === 'torus') {
+        strokeLines(torusLines(1, 0.35, 12, 14), px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1);
+      } else if (sh.kind === 'gyro') {
+        strokeLines(gyroLines(1), px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1.2);
+      } else {
+        var solid = SOLIDS[sh.kind];
+        if (solid) strokeSolid(solid.v, solid.e, px, py, rotX, rotY, sc, sh.rgb, sh.alpha, 1);
+      }
+    }
+
+    for (var m2 = 0; m2 < marks.length; m2++) {
+      var mk2 = marks[m2];
+      var mx = mk2.x * W + mouseX * 24 * mk2.z;
+      var my = ((mk2.y * H - scroll * 0.05 * mk2.z) % H + H) % H;
+      var ma = 0.05 + 0.10 * mk2.z;
+      ctx.strokeStyle = 'rgba(184,255,87,' + ma.toFixed(3) + ')';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(mx - mk2.s, my);
+      ctx.lineTo(mx + mk2.s, my);
+      ctx.moveTo(mx, my - mk2.s);
+      ctx.lineTo(mx, my + mk2.s);
+      ctx.stroke();
+    }
+  }
+
+  /* ════════════════ 3D text cylinder ════════════════ */
+  var ring = document.getElementById('ring');
+  if (ring) {
+    var words = ['PLAY', 'BUILD', 'SIMULATE', 'SHIP', 'REPEAT', 'EXPLORE', 'CREATE', 'BREAK', 'FIX', 'LAUNCH', 'WIRE', 'SHAPES'];
+    var frag = document.createDocumentFragment();
+    for (var w = 0; w < 12; w++) {
+      var sp = document.createElement('span');
+      sp.textContent = words[w % words.length];
+      sp.style.setProperty('--a', (w * 30) + 'deg');
+      frag.appendChild(sp);
+    }
+    ring.appendChild(frag);
+  }
+
+  /* ════════════════ hero ════════════════ */
+  var heroStage = document.getElementById('heroStage');
+  var heroMeta = document.getElementById('heroMeta');
+
+  function updateHero(vh) {
+    var p = clamp(getScroll() / (vh * 0.85), 0, 1);
+    if (heroStage) {
+      heroStage.style.transform =
+        'translateZ(' + (-p * 240).toFixed(1) + 'px) rotateX(' + (p * 14).toFixed(2) + 'deg) translateY(' + (p * 50).toFixed(1) + 'px)';
+      heroStage.style.opacity = (1 - p * 0.92).toFixed(3);
+    }
+    if (heroMeta) {
+      heroMeta.style.transform = 'translateZ(' + (-p * 160).toFixed(1) + 'px)';
+      heroMeta.style.opacity = (1 - p).toFixed(3);
+    }
+  }
+
+  /* ════════════════ hover-flip cards ════════════════ */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+
+  var cardState = cards.map(function (el) {
+    return {
+      el: el,
+      scene: el.querySelector('.card-scene'),
+      rx: 0, s: 1, ty: 0, o: 0,
+      flip: 0, tflip: 0,
+      hover: false,
+      revealed: false
+    };
+  });
+
+  function setFlip(st, v) {
+    st.tflip = v;
+    if (reduceMotion && st.scene) {
+      st.scene.style.transform = v === 180 ? 'rotateY(180deg)' : '';
+    }
+  }
+
+  var pendingFlip = null; // { st, interval } — card waiting to flip in
+
+  function flipIn(st) {
+    if (pendingFlip) {
+      clearInterval(pendingFlip.interval);
+      pendingFlip = null;
+    }
+    // find any card still not fully back to 0 and wait for it
+    var resetting = cardState.filter(function (s) { return s !== st && Math.abs(s.flip) > 20; });
+    if (resetting.length) {
+      var interval = setInterval(function () {
+        var stillGoing = cardState.filter(function (s) { return s !== st && Math.abs(s.flip) > 20; });
+        if (!stillGoing.length) {
+          clearInterval(interval);
+          pendingFlip = null;
+          if (st.hover) setFlip(st, 180);
+        }
+      }, 16);
+      pendingFlip = { st: st, interval: interval };
+    } else {
+      setFlip(st, 180);
+    }
+  }
+
+  cardState.forEach(function (st) {
+    var el = st.el;
+
+    el.addEventListener('pointerenter', function (e) {
+      st.hover = true;
+      if (e.pointerType !== 'touch') flipIn(st);
+    });
+
+    el.addEventListener('pointerleave', function (e) {
+      st.hover = false;
+      if (pendingFlip && pendingFlip.st === st) {
+        clearInterval(pendingFlip.interval);
+        pendingFlip = null;
+      }
+      if (e.pointerType !== 'touch') setFlip(st, 0);
+    });
+
+    el.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      var r = el.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      el.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+      el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+    });
+  });
+
+  function updateCards(vh) {
+    var rects = cards.map(function (el) { return el.getBoundingClientRect(); });
+    for (var i = 0; i < cardState.length; i++) {
+      var st = cardState[i];
+      var r = rects[i];
+      if (!st.revealed && r.top < vh * 0.94) st.revealed = true;
+
+      var center = r.top + r.height * 0.5;
+      var d = clamp((center - vh * 0.5) / (vh * 0.5 + r.height * 0.5), -1, 1);
+      var dist = Math.abs(d);
+
+      var tRx = d * -11;
+      var tScale = (1 - dist * 0.05) * (st.hover ? 1.02 : 1);
+      var tTy = st.revealed ? 0 : 30;
+      var tO = st.revealed ? 1 - dist * dist * 0.45 : 0;
+
+      st.rx = lerp(st.rx, tRx, 0.14);
+      st.s = lerp(st.s, tScale, 0.14);
+      st.ty = lerp(st.ty, tTy, 0.14);
+      st.o = lerp(st.o, tO, 0.14);
+      st.flip = lerp(st.flip, st.tflip, 0.08);
+
+      if (st.scene) {
+        st.scene.style.transform =
+          'translateY(' + st.ty.toFixed(2) + 'px) ' +
+          'rotateX(' + st.rx.toFixed(2) + 'deg) ' +
+          'rotateY(' + st.flip.toFixed(2) + 'deg) ' +
+          'scale(' + st.s.toFixed(4) + ')';
+      }
+      st.el.style.opacity = st.o.toFixed(3);
+    }
+  }
+
+  /* ════════════════ main loop ════════════════ */
+  var progressBar = document.getElementById('progressBar');
+  var rafId = null;
+
+  function frame(now) {
+    var vh = window.innerHeight;
+
+    updateHero(vh);
+    updateCards(vh);
+
+    if (ring) {
+      ring.style.transform = 'rotateX(-12deg) rotateY(' + (getScroll() * 0.06 + now * 0.004).toFixed(2) + 'deg)';
+    }
+
+    if (progressBar) {
+      var doc = document.documentElement;
+      var max = Math.max(1, doc.scrollHeight - vh);
+      progressBar.style.transform = 'scaleX(' + clamp(getScroll() / max, 0, 1).toFixed(4) + ')';
+    }
+
+    drawBackground(now);
+    rafId = requestAnimationFrame(frame);
+  }
+
+  if (reduceMotion) {
+    document.body.classList.add('reduced');
+    cards.forEach(function (el) { el.style.opacity = '1'; });
+  } else {
+    rafId = requestAnimationFrame(frame);
+  }
+
+  document.addEventListener('visibilitychange', function () {
+    if (reduceMotion) return;
+    if (document.hidden) {
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = null;
+    } else if (!rafId) {
+      rafId = requestAnimationFrame(frame);
+    }
+  });
+})();
 </script>
 </body>
 </html>
