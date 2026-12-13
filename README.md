@@ -29,6 +29,16 @@ A virtual pottery wheel that lets you squish, shape, and paint your own 3D ceram
 A virtual network hacking simulator, where you hack into networks to serve release files and serve justice.
 
 **Tags:** simulation · hacking · computer
+
+### [Rocketry](https://devdynaf.github.io/rocketry/)
+A space flight simulator, where you build and test out rockets.
+
+**Tags:** simulation · space · building
+
+### [Cursor As The Terrain](https://devdynaf.github.io/cursorastheterrain/)
+A novel platformer game, where your cursor acts as an interactive object.
+
+**Tags:** platformer · physics · leveling
 ---
 
 ##  Why DYNAF.GAMES?
@@ -36,16 +46,6 @@ A virtual network hacking simulator, where you hack into networks to serve relea
 - **No account required** — open a link and start playing
 - **No downloads** — everything runs in-browser via HTML5 Canvas/JS
 - **Works on desktop and mobile**
-- **Lightweight and fast-loading**, hosted on GitHub Pages
-
----
-
-##  Tech Stack
-
-- HTML5 / CSS3 / Vanilla JavaScript
-- Canvas-based rendering for physics and grid simulations
-- Hosted free on **GitHub Pages**
-- No frameworks, no build step — just open and play
 
 ---
 
